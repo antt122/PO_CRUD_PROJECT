@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>YGROUP08_SE1720</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Final Project</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>Please enter a Purchase Order number</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Please enter a PO number to print</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Smartform ZSF_GROUP08_PO_PRINT not found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Printed successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Error during Smartform processing</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Please enter a PO number to display</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Please enter a PO number to update</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Please enter a PO number to delete</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Purchase Order &amp;1 created successfully.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Purchase Order &amp;1 updated successfully.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Purchase Order &amp;1 deleted successfully.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Please enter PO number and item.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>No PO found in the system.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Missing required data</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Error occurred while saving PO</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Error occurred while updating PO</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Error occurred while deleting PO</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Please select a function before Execute.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>Upload executed successfully.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>File path not found or invalid.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>File dialog failed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>File selection cancelled or no file chosen.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Error reading internal file table.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Running in Simulation (Test) mode.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Running in Execution (Real) mode.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please browse for a file first.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Failed to upload file from frontend.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>File is empty or could not be read.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>Errors found during file parsing. Check error log.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>No valid data parsed from file.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Processing complete.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>No results to display.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Error creating result ALV.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Missing Action or PO Number for Update/Delete</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Row &amp; Item processed.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>No valid Supplier</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>No choice</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>No supplier found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>PO Updated successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>Item not found in PO</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Deletion cancelled by user</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>YGROUP08_SE1720</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>Purchase Order &amp;1 was marked for deletion</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

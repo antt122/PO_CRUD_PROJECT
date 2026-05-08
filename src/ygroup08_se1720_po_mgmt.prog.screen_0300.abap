@@ -1,0 +1,6 @@
+PROCESS BEFORE OUTPUT.
+  MODULE status_300.
+  MODULE init_screen_300.
+
+PROCESS AFTER INPUT.
+  MODULE user_command_300.
